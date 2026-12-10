@@ -5,3 +5,22 @@
 .social-links{display:flex;flex-wrap:wrap;gap:12px 22px;margin:24px 0}.social-link,.contact-link{display:flex;align-items:center;gap:9px;text-decoration:none}.social-link{color:#e5eee5;font-size:13px}.social-link:hover{text-decoration:underline}.contact-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px;margin-top:32px}.contact-link{padding:18px;border:1px solid #d8d9d0;border-radius:10px;color:#23392b;background:#fff;overflow-wrap:anywhere}.contact-link:hover{background:#eef1e9}.social-arrow{margin-left:auto}.contact-link svg,.social-link svg{flex-shrink:0}.social-link:focus-visible,.contact-link:focus-visible{outline:2px solid #839d86;outline-offset:4px}
 
 footer.j-footer{background:#202c25;color:#f6f5ed;padding:48px 0 22px}.j-footer .footer-kicker{font-size:10px;letter-spacing:2px;color:#a9b8ac}.j-footer h2{font:400 clamp(28px,4vw,46px)/1.15 Georgia,serif;margin:14px 0}.j-footer .footer-cta{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:28px}.j-footer p{color:#bfcac0;font-size:13px;line-height:1.7}.j-footer .footer-middle{position:relative;isolation:isolate;overflow:hidden;border-block:1px solid #435148;padding:32px 0;display:grid;grid-template-columns:1fr .65fr 1.5fr;gap:32px}.j-footer .footer-middle:before{content:'Jandee.';position:absolute;inset:0;display:grid;place-items:center;font:400 clamp(100px,23vw,310px)/1 Georgia,serif;letter-spacing:-.065em;color:rgba(255,255,255,.045);z-index:-1;pointer-events:none;white-space:nowrap}.j-footer .footer-brand{font-size:28px;font-weight:400;letter-spacing:-1px;color:#f6f5ed}.j-footer h3{font-size:13px;font-weight:500;margin:0 0 15px}.j-footer .footer-nav,.j-footer .footer-socials{display:grid;gap:12px;align-content:start}.j-footer a{color:#d5ddd5;text-decoration:none}.j-footer a:hover{color:white;text-decoration:underline}.j-footer .footer-nav a{font-size:13px}.j-footer .social-link{font-size:12px;overflow-wrap:anywhere}.j-footer .social-link svg{width:32px;height:32px;padding:7px;border:1px solid #536158;border-radius:7px;box-sizing:border-box}.j-footer .footer-bottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:18px;color:#a9b8ac;font-size:11px}.j-footer .btn{color:#202c25;background:#f6f5ed}@media(max-width:650px){.j-footer .footer-middle{grid-template-columns:1fr 1fr;gap:24px}.j-footer .footer-connect{grid-column:1/-1}.j-footer .footer-middle:before{font-size:clamp(100px,30vw,200px)}}
+
+
+/* Jandee. editorial footer polish */
+.j-footer .footer-middle{grid-template-columns:minmax(0,1fr) minmax(110px,.65fr) minmax(230px,1.45fr);gap:clamp(22px,4vw,54px);padding-block:42px}
+.j-footer .footer-middle:before{z-index:0;color:rgba(255,255,255,.05);transform:translateY(9%);font-size:clamp(112px,23vw,280px)}
+.j-footer .footer-middle>*{position:relative;z-index:1;min-width:0}
+.j-footer .footer-brand{font-size:29px;font-weight:400;letter-spacing:-1.3px}
+.j-footer .footer-brand:hover{text-decoration:none}
+.j-footer .footer-socials{gap:8px}
+.j-footer .footer-socials .social-link{display:flex;align-items:center;gap:12px;max-width:100%;width:fit-content;padding:5px 8px 5px 0;border-radius:8px;font-size:12px;transition:color .2s ease,transform .2s ease}
+.j-footer .footer-socials .social-link:hover{color:#fff;text-decoration:none;transform:translateX(3px)}
+.j-footer .footer-socials .social-link svg{width:34px;height:34px;padding:8px;border:1px solid #536158;border-radius:8px;background:rgba(255,255,255,.025)}
+.j-footer .footer-socials .social-link:hover svg{border-color:#9cad9c;background:rgba(255,255,255,.075)}
+.j-footer .footer-socials .social-link span{overflow-wrap:anywhere}
+.j-footer .footer-bottom{align-items:center;min-height:44px}
+.j-footer a:focus-visible{outline:2px solid #d2e3cf;outline-offset:4px;border-radius:4px}
+@media(max-width:780px){.j-footer .footer-middle{grid-template-columns:1fr 1fr}.j-footer .footer-connect{grid-column:1/-1}.j-footer .footer-middle:before{font-size:clamp(118px,30vw,240px)}}
+@media(max-width:450px){.j-footer .footer-middle{gap:27px 14px}.j-footer .footer-socials .social-link{font-size:11px}.j-footer .footer-bottom{line-height:1.6}}
+@media(prefers-reduced-motion:reduce){.j-footer .footer-socials .social-link{transition:none}}
