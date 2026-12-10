@@ -1,0 +1,1 @@
+Extract all files into one folder. Open index.html in Chrome or VS Code Live Server. Toolkit logos require internet. Testimonials are placeholders; contact uses GitHub. Resume is a printable draft. No live deployment.
