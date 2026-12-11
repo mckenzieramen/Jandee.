@@ -24,3 +24,6 @@ footer.j-footer{background:#202c25;color:#f6f5ed;padding:48px 0 22px}.j-footer .
 @media(max-width:780px){.j-footer .footer-middle{grid-template-columns:1fr 1fr}.j-footer .footer-connect{grid-column:1/-1}.j-footer .footer-middle:before{font-size:clamp(118px,30vw,240px)}}
 @media(max-width:450px){.j-footer .footer-middle{gap:27px 14px}.j-footer .footer-socials .social-link{font-size:11px}.j-footer .footer-bottom{line-height:1.6}}
 @media(prefers-reduced-motion:reduce){.j-footer .footer-socials .social-link{transition:none}}
+
+/* Editorial personal wordmark */
+.brand,.footer-brand{font-family:"Bodoni MT","Didot","Baskerville",Georgia,serif!important;font-weight:400!important;letter-spacing:-.065em!important;font-style:normal;text-decoration:none;line-height:1.1}.brand{font-size:36px!important;color:#244635!important}.footer-brand{font-size:clamp(40px,5vw,64px)!important;color:inherit!important}@media(max-width:600px){.brand{font-size:30px!important}}
