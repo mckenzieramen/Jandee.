@@ -38,3 +38,5 @@ footer.j-footer{background:#202c25;color:#f6f5ed;padding:48px 0 22px}.j-footer .
 
 /* Stable scrolling and lightweight offscreen sections */
 html{scroll-behavior:auto;scrollbar-gutter:stable}.live-project{contain:layout paint style}.live-frame{background:#e9ece5}.live-frame iframe:not([src]){visibility:hidden}.live-frame iframe{transition:none}.j-footer .footer-socials .social-link:hover{transform:none}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.portrait-stage .hero-expertise{gap:0}.portrait-stage .hero-expertise .expertise-label{font-size:11px;color:#526657;margin-bottom:12px;letter-spacing:.04em}.portrait-stage .hero-expertise>div{display:block;font-family:Georgia,serif;font-size:clamp(16px,1.5vw,22px);font-weight:400;text-transform:none;letter-spacing:0;padding:11px 0;border-bottom:1px solid #31543d30;color:#203b2d}.portrait-stage .hero-expertise>div:last-child{border-bottom:0}@media(max-width:700px){.portrait-stage .hero-expertise .expertise-label{grid-column:1/-1}.portrait-stage .hero-expertise>div{font-size:16px;padding:9px 0}}
